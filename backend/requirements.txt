@@ -1,0 +1,11 @@
+fastapi[all]
+uvicorn[standard]
+alembic
+mysql-connector-python
+PyMySQL
+SQLAlchemy
+minio
+python-dotenv
+python-jose[cryptography]
+passlib[bcrypt]
+midtransclient

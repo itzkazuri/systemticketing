@@ -1,0 +1,32 @@
+.DS_Store
+
+# ── Env files (semua level) ─────────────────────────────────
+# Jangan commit .env apapun kecuali .env.example
+.env
+.env.local
+.env.production
+.env.staging
+backend/.env
+backend/.env.production
+backend/.env.local
+Frontend/.env
+Frontend/.env.production
+Frontend/.env.local
+
+# ── Node ────────────────────────────────────────────────────
+/node_modules/
+Frontend/node_modules/
+
+# ── React Router / Vite build ───────────────────────────────
+/.react-router/
+/build/
+Frontend/build/
+Frontend/dist/
+
+# ── Python ──────────────────────────────────────────────────
+backend/venv/
+backend/__pycache__/
+backend/**/__pycache__/
+backend/*.pyc
+backend/*.pyo
+backend/alembic/versions/*.pyc
